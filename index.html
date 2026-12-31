@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scanca | Identify Any Car With Your iPhone Camera</title>
+<meta name="description" content="Scanca is the AI app that identifies any car in seconds. Join the Scandrop waitlist for early access on iOS.">
+<link rel="canonical" href="https://scanca.io/">
+<meta name="theme-color" content="#0A0F1E">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Scanca">
+
+<!-- SHARE PREVIEW (iMessage, Instagram, X). OG IMAGE PATH: upload og-image.jpg next to this file. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scanca">
+<meta property="og:url" content="https://scanca.io/">
+<meta property="og:title" content="Point. Scan. Know any car.">
+<meta property="og:description" content="Join Scandrop and be first in line when Scanca launches on iOS.">
+<meta property="og:image" content="https://scanca.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A red sports car on a New York street, half photo and half glowing cyan wireframe. Be first to scan.">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- FAVICON: the finished Scanca logo as inline SVG -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%2342AFFD'/%3E%3Cpath fill='%23FFF' fill-rule='evenodd' d='M20.9 89.3C16.7 88.9 13.2 85.3 12.8 81C12.6 79.7 12.7 72.3 12.8 72C13 71.7 13.1 71.6 14.3 71.6C16 71.6 15.9 71.2 15.9 76.3C15.9 80.8 15.9 81 16.3 82.2C17 83.9 18.6 85.3 20.4 85.9C21 86.1 21.1 86.1 26.1 86.1C30.3 86.2 31.2 86.2 31.3 86.3C31.9 86.8 31.8 88.9 31.2 89.3C30.9 89.4 22.2 89.4 20.9 89.3ZM68.9 89.3C68.3 89.1 68.1 87 68.6 86.4L68.8 86.2L73.9 86.1C78.5 86.1 79 86.1 79.5 85.9C81.6 85.3 83.2 83.8 83.9 81.5C84.1 81 84.1 80.9 84.1 76.6C84.2 71.1 84 71.6 85.7 71.6C87.5 71.6 87.3 71.2 87.3 76.3C87.3 81.5 87.2 82.3 86.3 84.1C85 86.7 82.8 88.5 79.8 89.2C79.2 89.4 69.2 89.5 68.9 89.3ZM59.6 68.3C57.2 68.1 56.3 67.7 55.8 66.3C55.6 65.8 55.6 65.8 55 65.8C42.9 66 34.4 65.9 30.2 65.5C29 65.3 29 65.3 28.8 65.8C28.2 67.1 27.6 67.3 25.4 67.3C20.6 67.3 19.6 66 19.6 59C19.6 56.4 19.6 56.1 20 54.5C21.2 50.2 24.1 47.1 28.3 45.8C28.9 45.7 29.4 45.5 29.4 45.5C29.4 45.5 29.4 45.3 29.3 45.1C28.4 43.2 30.6 41.6 32.9 42.5L33.4 42.7L34.5 41.6C38.4 37.7 41.9 35 43.5 34.6C45.4 34.1 65.4 33.9 67.3 34.3C70.9 35.2 74.7 38.9 76 43C76.1 43.4 76.2 43.5 76.5 43.7C79.7 46.1 80.9 51.3 79.9 58.3C79.4 62.1 78.8 62.9 76.6 63C75.1 63 74.7 62.9 74.2 62.5L73.9 62.1L72.9 62.3C72 62.6 68.1 63.6 67.5 63.7C67.2 63.8 67.2 63.8 67 64.4C66.3 67.6 64.9 68.5 61 68.3C60.8 68.3 60.2 68.3 59.6 68.3ZM64.6 65.3C66.1 64.4 66.7 58.8 65.7 55.3C65.2 53.6 64.3 52.9 63.5 53.8C61.2 56.2 62.2 66.9 64.6 65.3ZM78 60.2C78.8 58.6 78.8 52.7 77.9 51.6C77.2 50.8 76.7 52.1 76.5 54.9C76.2 58.6 77.1 61.7 78 60.2ZM40.2 56.9C43.9 56.6 45.5 56 45.1 55.1C44.9 54.6 44.8 54.6 42.8 54.7C40.4 54.8 35.3 54.8 33.3 54.7C30.6 54.5 30.3 54.6 30.4 55.3C30.6 56.4 35.6 57.2 40.2 56.9ZM53 56.5C57.3 56.2 57.9 55.8 59.2 52.8C60.1 50.9 59.5 50.6 56.2 51.3C51 52.4 46.8 54.8 47.4 56.3C47.6 56.7 49.7 56.8 53 56.5ZM27.7 56C29.1 55.3 27 53.2 23.7 51.9C22.4 51.4 21.8 51.9 21.5 53.6C21.4 54.4 21.9 55.2 22.8 55.5C24.1 56 27.1 56.3 27.7 56ZM59 44.8C60.3 44.7 60.8 44.4 61.1 43.7C61.4 42.9 62.5 38 62.5 37.4C62.5 36.5 62.4 36.5 52.1 36.6C44 36.6 43.3 36.6 42.7 36.9C40.9 37.8 35.1 43.3 35.1 44C35.1 44.8 35.1 44.8 42.9 44.9C45.3 45 58.1 44.9 59 44.8ZM64.7 44.1C66.5 41.4 71.1 41.2 71.4 43.9C71.4 44.3 71.4 44.4 71.5 44.4C71.9 44.3 73.4 44 73.6 43.9C73.9 43.8 73.9 43.7 73.3 42.5C70.9 37.5 67.4 34.9 65.8 37C65 38.1 63.8 43.7 64.2 44.5C64.3 44.7 64.3 44.7 64.7 44.1ZM13 28.3C12.7 28 12.7 28 12.7 23.3C12.7 18.6 12.7 18.6 13.2 17.3C14.1 14.3 16.6 12 19.8 11.1C20.5 10.9 20.5 10.9 25.9 10.9C32.4 10.8 31.8 10.7 31.9 12.3C31.9 14.3 32.5 14.2 26.2 14.2C20 14.2 19.6 14.3 18.1 15.6C16.1 17.3 15.9 18.1 15.9 23.6C15.8 28.2 15.8 28.2 15.5 28.4C15.1 28.6 13.2 28.5 13 28.3ZM84.5 28.4C84.1 28.2 84.1 28 84.1 23.7C84.1 20 84.1 19.6 84 19C83.5 17.1 82.2 15.5 80.4 14.7C79.4 14.2 79.4 14.2 74 14.2C67.8 14.2 68.2 14.3 68.3 12.4C68.3 10.7 67.8 10.8 73.8 10.8C78 10.8 79 10.9 79.6 11C83.6 11.7 86.8 15 87.2 19.2C87.4 20.2 87.3 27.8 87.2 28C87 28.4 86.9 28.5 85.7 28.5C85.1 28.5 84.6 28.4 84.5 28.4Z'/%3E%3C/svg%3E">
+
+<link rel="preload" as="image" href="img/hero.webp" type="image/webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&display=swap">
+
+<!-- ANALYTICS SLOT: uncomment ONE block and replace the ALL CAPS part.
+<script defer data-domain="scanca.io" src="https://plausible.io/js/script.js"></script>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=GOOGLE_ANALYTICS_ID"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','GOOGLE_ANALYTICS_ID');</script>
+-->
+
+<style>
+/* =====================================================================
+   BRAND TOKENS. Change a color here and it changes everywhere.
+   ===================================================================== */
+:root {
+  --bg-0: #060914;  --bg-1: #0A0F1E;  --bg-2: #111832;  --bg-3: #1A2347;
+  --cyan: #00E5FF;  --cyan-dim: #00B8CC;  --cyan-glow: rgba(0, 229, 255, .35);
+  --orange: #FF8A3D;  --white: #FFFFFF;
+  --text-1: #F2F6FF;  --text-2: #A9B4D0;  --text-3: #6B7799;
+  --success: #3DFFA2;  --error: #FF5C7A;
+  --brand: #42AFFD;  --paper: #F6F8FD;  --ink: #0A0F1E;
+  --t-common: #C3CCE2;  --t-uncommon: #5DBBFF;  --t-rare: #C2A2FF;  --t-super: #F0C75E;
+  --font: Inter, -apple-system, "SF Pro Display", system-ui, sans-serif;
+  --rhythm: 80px;
+  --gl: max(20px, env(safe-area-inset-left, 0px));
+  --gr: max(20px, env(safe-area-inset-right, 0px));
+  color-scheme: dark;
+}
+
+/* ---------- base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg-0); color: var(--text-1); font: 400 1.05rem/1.6 var(--font); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1 { font-size: clamp(2.75rem, 11.6vw, 5.5rem); font-weight: 800; line-height: 1; letter-spacing: -.04em; }
+h2 { font-size: clamp(2.2rem, 7.4vw, 4rem); font-weight: 800; line-height: 1.03; letter-spacing: -.035em; text-wrap: balance; }
+h3 { font-size: 1.25rem; font-weight: 700; line-height: 1.3; letter-spacing: -.015em; }
+a { color: inherit; }
+img, svg { display: block; }
+img { height: auto; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
+[id] { scroll-margin-top: 90px; }
+[hidden] { display: none !important; }
+.wrap { max-width: 1200px; margin-inline: auto; padding-left: var(--gl); padding-right: var(--gr); }
+.section { padding-block: var(--rhythm); }
+.lede { color: var(--text-2); font-size: 1.125rem; max-width: 34em; margin-top: 14px; }
+.tag { display: inline-block; vertical-align: middle; padding: 3px 12px; border-radius: 99px; border: 1px solid rgba(255, 138, 61, .55); color: #FFB27F; font-size: .85rem; font-weight: 500; letter-spacing: 0; white-space: nowrap; }
+.fine { font-size: .85rem; color: var(--text-2); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 12px; top: -80px; z-index: 60; background: var(--cyan); color: var(--bg-1); font-weight: 700; padding: 12px 18px; border-radius: 12px; }
+.skip:focus { top: 12px; }
+
+/* ---------- buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; border: 0; border-radius: 999px; cursor: pointer; white-space: nowrap;
+  background: linear-gradient(135deg, var(--cyan), var(--cyan-dim)); color: var(--bg-1); font-weight: 700; text-decoration: none;
+  box-shadow: 0 0 24px var(--cyan-glow); transition: transform .18s, box-shadow .18s;
+}
+.btn:hover { transform: translateY(-2px); box-shadow: 0 0 40px rgba(0, 229, 255, .6); }
+.btn:active { transform: scale(.98); }
+.btn[disabled] { cursor: progress; opacity: .75; transform: none; }
+.btn-sm { min-height: 44px; padding: 0 20px; font-size: .95rem; }
+.btn-line { background: none; color: var(--text-1); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .3); }
+.btn-line:hover { box-shadow: inset 0 0 0 1px var(--cyan); }
+
+/* ---------- nav ---------- */
+.nav { position: fixed; inset: 0 0 auto; z-index: 40; padding-top: env(safe-area-inset-top, 0px); transition: background .25s; }
+.nav.stuck { background: rgba(6, 9, 20, .72); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; font-weight: 800; font-size: 1.4rem; letter-spacing: -.035em; }
+.brand svg { width: 34px; height: 34px; }
+
+/* ---------- signup form ---------- */
+.signup { max-width: 500px; }
+.waitlist { display: grid; gap: 10px; }
+.waitlist .row { display: grid; grid-template-columns: 1fr auto; gap: 6px; padding: 5px; border-radius: 99px; background: rgba(17, 24, 50, .88); border: 1px solid #5F6E99; }
+.waitlist .row:focus-within { border-color: var(--cyan); box-shadow: 0 0 0 3px rgba(0, 229, 255, .3); }
+.waitlist .row.bad { border-color: var(--error); }
+.waitlist input[type="email"] { min-width: 0; width: 100%; min-height: 48px; padding: 0 4px 0 17px; border: 0; background: none; color: var(--text-1); font: 400 1rem var(--font); }
+.waitlist input[type="email"]::placeholder { color: #BCC6DF; opacity: 1; }
+.waitlist input[type="email"]:focus { outline: none; }
+.waitlist .btn { min-height: 48px; padding: 0 20px; font-size: 1rem; }
+.trap { position: absolute; left: -9999px; }
+.msg { color: #FF8CA1; font-size: .95rem; font-weight: 500; padding-left: 18px; }
+.msg:empty { display: none; }
+.micro { font-size: .95rem; margin-top: 10px; }
+.hero .consent { padding-right: 34px; }
+.consent { font-size: .8125rem; line-height: 1.45; color: var(--text-2); margin-top: 3px; }
+.waitlist + .consent, .done + .consent { margin-top: 10px; }
+.done { display: grid; gap: 4px; justify-items: start; }
+.done svg { width: 44px; height: 44px; margin-bottom: 4px; }
+.done strong { font-size: 1.4rem; letter-spacing: -.02em; }
+.done span { color: var(--text-2); }
+.done .btn { margin-top: 10px; }
+#beehiiv-embed-slot:empty { display: none; }
+#beehiiv-embed-slot iframe { width: 100% !important; border: 0 !important; border-radius: 16px !important; background: transparent !important; }
+
+/* ---------- scan effect, shared by the hero and the demo ----------
+   .beam is a window that slides down. The wireframe inside it slides up by the
+   same distance, so it always lines up with the photo underneath. */
+.zone { position: absolute; left: 0; right: 0; overflow: hidden; pointer-events: none; }
+.beam { position: absolute; inset: 0 0 auto; height: 50%; overflow: hidden; will-change: transform; }
+.beam::after { content: ""; position: absolute; inset: auto 0 0; height: 3px; background: #E8FDFF; box-shadow: 0 0 10px 2px var(--cyan), 0 0 30px 9px rgba(0, 229, 255, .7); }
+.beam .still { position: absolute; inset: 0 0 auto; height: 200%; will-change: transform; }
+.beam img { position: absolute; left: 0; width: 100%; max-width: none; }
+@keyframes beam { from { transform: translateY(-101%); } to { transform: translateY(202%); } }
+@keyframes still { from { transform: translateY(50.5%); } to { transform: translateY(-101%); } }
+@keyframes heroBeam { from { transform: translateY(-101%); } 58%, to { transform: translateY(202%); } }
+@keyframes heroStill { from { transform: translateY(50.5%); } 58%, to { transform: translateY(-101%); } }
+@keyframes land { 0%, 4% { opacity: 1; transform: none; } 8%, 46% { opacity: 0; transform: scale(.7); } 52% { opacity: 1; transform: scale(1.06); } 55%, 100% { opacity: 1; transform: none; } }
+.frame { position: absolute; pointer-events: none; animation: frame 2s ease-in-out infinite; }
+.frame i { position: absolute; width: 15%; aspect-ratio: 1; border: 0 solid var(--cyan); filter: drop-shadow(0 0 6px var(--cyan)); }
+.frame i:nth-child(1) { left: 0; top: 0; border-width: 4px 0 0 4px; border-top-left-radius: 22px; }
+.frame i:nth-child(2) { right: 0; top: 0; border-width: 4px 4px 0 0; border-top-right-radius: 22px; }
+.frame i:nth-child(3) { right: 0; bottom: 0; border-width: 0 4px 4px 0; border-bottom-right-radius: 22px; }
+.frame i:nth-child(4) { left: 0; bottom: 0; border-width: 0 0 4px 4px; border-bottom-left-radius: 22px; }
+@keyframes frame { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
+
+/* ---------- hero: the page is the viewfinder ---------- */
+.hero { position: relative; overflow: hidden; isolation: isolate; background: var(--bg-1); height: 100vh; height: 100svh; min-height: 720px; max-height: 940px; }
+.view { position: absolute; z-index: -2; top: 0; left: 50%; height: 100%; aspect-ratio: 3 / 4; transform: translateX(-47%); }
+.view > img { width: 100%; height: 100%; }
+.view.tags { z-index: 1; pointer-events: none; }
+.view .zone { top: 22%; height: 50%; }
+.view .beam, .view .still { animation: heroBeam 6.4s linear infinite; }
+.view .still { animation-name: heroStill; }
+.hit { animation: land 6.4s linear infinite; }
+.hero.paused .beam, .hero.paused .still, .hero.paused .hit, .hero.paused .frame { animation-play-state: paused; }
+.pause { position: absolute; z-index: 3; right: calc(var(--gr) - 10px); bottom: 8px; width: 44px; height: 44px; border: 0; background: none; cursor: pointer; opacity: .75; }
+.pause:hover { opacity: 1; }
+.pause::before { content: ""; display: block; width: 13px; height: 15px; margin: auto; border: solid var(--white); border-width: 0 4px; }
+.hero.paused .pause::before { border: solid transparent; border-width: 8px 0 8px 14px; border-left-color: var(--white); width: 0; height: 0; }
+.view .beam img { top: -44%; height: 200%; }
+.view .frame { left: 12.5%; width: 69%; top: 26.5%; height: 41.5%; }
+.view .frame i { width: 14%; }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgba(6,9,20,.94), rgba(6,9,20,.72) 24%, transparent 36%, transparent 58%, rgba(6,9,20,.9) 71%, var(--bg-0) 88%); }
+.hero-in { height: 100%; display: flex; flex-direction: column; justify-content: space-between; padding-top: calc(78px + env(safe-area-inset-top, 0px)); padding-bottom: 18px; }
+.hero h1 span { display: block; width: fit-content; background: linear-gradient(90deg, #00E5FF, #7AF0FF); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .1em; }
+.hero .lede { margin: 0 0 12px; font-size: 1rem; line-height: 1.45; color: #D3DBEE; }
+.hit { position: absolute; z-index: 2; right: 15.5%; top: 62.5%; display: grid; grid-template-columns: auto auto; gap: 0 9px; align-items: center; padding: 7px 15px 8px 9px; border-radius: 14px; background: var(--paper); color: var(--ink); line-height: 1.25; box-shadow: 0 0 26px var(--cyan-glow); }
+.hit svg { width: 24px; height: 24px; grid-row: 1 / 3; }
+.hit b { font-size: .9375rem; letter-spacing: -.01em; white-space: nowrap; }
+.hit small { font-size: .75rem; color: #46516F; white-space: nowrap; }
+.pill-count { display: inline-flex; padding: 5px 14px; border-radius: 999px; background: var(--bg-3); font-size: .95rem; margin-bottom: 12px; }
+
+/* ---------- try a scan ---------- */
+.try { background: var(--bg-0); }
+.lab { display: grid; gap: 22px; margin-top: 32px; }
+.scanner { min-width: 0; }
+.finder { position: relative; aspect-ratio: 1; border-radius: 26px; overflow: hidden; background: var(--bg-2); }
+.finder > img { width: 100%; height: 100%; object-fit: cover; }
+.finder .zone { inset: 0; }
+.finder .beam img { top: 0; height: 100%; object-fit: cover; }
+.finder .beam { transform: translateY(-101%); }
+.finder.scanning .beam { animation: beam 1.5s cubic-bezier(.4, 0, .5, 1); }
+.finder.scanning .still { animation: still 1.5s cubic-bezier(.4, 0, .5, 1); }
+.finder .frame { inset: 7%; }
+.shutter { position: absolute; left: 50%; bottom: 5%; z-index: 3; display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 6px 24px 6px 7px; margin: 0; transform: translateX(-50%); border: 0; border-radius: 99px; background: rgba(6, 9, 20, .82); color: var(--white); font-weight: 700; cursor: pointer; white-space: nowrap; }
+.shutter::before { content: ""; width: 46px; height: 46px; border-radius: 50%; background: var(--cyan); border: 4px solid var(--bg-1); box-shadow: 0 0 0 3px var(--cyan); margin: 1px 3px; transition: transform .15s; }
+.shutter:hover::before { transform: scale(.92); } .shutter:active::before { transform: scale(.8); }
+.named { position: absolute; z-index: 3; left: 50%; top: 5%; transform: translateX(-50%); padding: 9px 20px 10px; border-radius: 14px; background: var(--paper); color: var(--ink); text-align: center; line-height: 1.25; white-space: nowrap; box-shadow: 0 0 26px var(--cyan-glow); }
+.named b { display: block; font-size: 1.0625rem; letter-spacing: -.015em; } .named span { font-size: .875rem; color: #46516F; }
+.named.pop { animation: pop .45s cubic-bezier(.2, 1.5, .4, 1); }
+.finder.scanning .named:not(.pop) { visibility: hidden; }
+@keyframes pop { from { transform: translateX(-50%) scale(.6); opacity: 0; } }
+.after { margin-top: 26px; } .after h3 { margin-bottom: 12px; font-size: 1.375rem; }
+.picks { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-top: 12px; }
+.picks button { padding: 0; border: 0; border-radius: 14px; overflow: hidden; background: var(--bg-2); cursor: pointer; aspect-ratio: 1; opacity: .62; transition: opacity .2s; }
+.picks button:hover { opacity: 1; }
+.picks button[aria-pressed="true"] { opacity: 1; outline: 3px solid var(--cyan); outline-offset: -3px; }
+.picks button:focus-visible { outline: 3px solid var(--white); }
+.picks img { width: 100%; height: 100%; object-fit: cover; }
+
+/* the result: a window sticker */
+.printer { min-width: 0; }
+.sticker { background: var(--paper); color: var(--ink); border-radius: 6px; overflow: hidden; }
+.sticker.print { animation: print .7s steps(14); }
+@keyframes print { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
+.st-top { display: flex; justify-content: space-between; align-items: center; background: var(--brand); padding: 11px 20px; font-weight: 700; font-size: .9375rem; }
+.st-top b { font-weight: 800; font-size: 1.25rem; letter-spacing: -.035em; }
+.st-name { padding: 18px 20px 16px; border-bottom: 3px solid var(--ink); }
+.st-name span { display: block; font-weight: 600; font-size: 1.0625rem; line-height: 1.3; }
+.st-name strong { display: block; font-size: clamp(2.5rem, 11vw, 3.75rem); font-weight: 800; line-height: 1; letter-spacing: -.045em; margin: 2px 0 6px -2px; }
+.st-specs { display: grid; grid-template-columns: 1fr 1fr; }
+.st-specs div { padding: 11px 20px 12px; border-bottom: 1px solid #C2CBDE; min-width: 0; }
+.st-specs div:nth-child(odd) { border-right: 1px solid #C2CBDE; }
+.st-specs dt { font-size: .8125rem; color: #46516F; line-height: 1.4; }
+.st-specs dd { font-weight: 700; line-height: 1.35; }
+.st-rare { margin: 18px 20px; border: 3px solid var(--ink); display: grid; grid-template-columns: auto 1fr; }
+.st-rare > b { font-size: 3.5rem; line-height: 1; font-weight: 800; letter-spacing: -.05em; padding: 11px 16px 12px; border-right: 3px solid var(--ink); font-variant-numeric: tabular-nums; min-width: 98px; text-align: center; }
+.st-rare > div { padding: 10px 16px; display: grid; align-content: center; gap: 7px; }
+.st-rare p { font-weight: 700; line-height: 1.2; } .st-rare p small { font-weight: 500; font-size: .8125rem; color: #46516F; display: block; }
+.meter { position: relative; height: 12px; background: linear-gradient(90deg, #C9D3E8, var(--brand) 45%, #9B6BFF 75%, #E0A81C); }
+.meter i { position: absolute; top: -4px; bottom: -4px; width: 5px; margin-left: -2px; background: var(--ink); left: calc(var(--v) * 1%); }
+.st-note { padding: 0 20px 18px; line-height: 1.5; }
+.st-note b { display: block; }
+.st-foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; padding: 0 20px 18px; font-size: .8125rem; color: #46516F; line-height: 1.4; }
+.st-foot i { flex: none; width: 132px; height: 34px; background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 5px, var(--ink) 5px 9px, transparent 9px 11px, var(--ink) 11px 12px, transparent 12px 17px, var(--ink) 17px 20px, transparent 20px 22px); }
+
+/* ---------- rarity: photo bars drawn to scale ---------- */
+.rare { background: var(--bg-1); }
+.bars { display: grid; gap: 22px; margin-top: 40px; }
+.bars li { display: grid; gap: 7px; }
+.bars .who { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.bars .who b { font-size: 1.125rem; letter-spacing: -.015em; }
+.bars .who span { font-weight: 600; color: var(--c); white-space: nowrap; }
+@media (max-width: 479px) { .bars .who em { display: none; } }
+.bars .who em { font-style: normal; }
+.bars .lane { display: flex; align-items: center; gap: 12px; }
+.bars .bar { flex: none; width: calc((100% - 62px) * var(--v) / 100); height: 84px; border-radius: 12px; border-right: 6px solid var(--c); overflow: hidden; background: var(--bg-2); }
+.bars .bar img { width: 100%; height: 100%; object-fit: cover; object-position: 50% var(--y, 50%); }
+.bars .n { font-size: 2.1rem; font-weight: 800; letter-spacing: -.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+
+/* ---------- the hunt ---------- */
+.hunt-grid { display: grid; gap: 40px; margin-top: 56px; }
+.sub { font-size: 1.5rem; font-weight: 800; letter-spacing: -.025em; margin-bottom: 16px; }
+.wanted li { display: grid; grid-template-columns: 1fr auto; gap: 0 16px; padding: 15px 0; border-top: 1px solid var(--bg-3); align-items: center; }
+.wanted li:last-child { border-bottom: 1px solid var(--bg-3); }
+.wanted b { font-size: clamp(1.45rem, 5.6vw, 2.35rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.12; }
+.wanted span { grid-column: 1; color: var(--text-2); }
+.wanted i { grid-row: 1 / 3; grid-column: 2; font-style: normal; font-weight: 800; font-size: 1.5rem; letter-spacing: -.03em; color: var(--t-super); font-variant-numeric: tabular-nums; }
+.wanted i.r { color: var(--t-rare); }
+.dare { position: relative; border-radius: 26px; overflow: hidden; align-self: start; isolation: isolate; aspect-ratio: 1; max-width: 480px; }
+.dare img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; }
+.dare div { position: absolute; inset: auto 0 0; padding: 80px 24px 22px; background: linear-gradient(transparent, rgba(6, 9, 20, .92) 55%); }
+.dare strong { display: block; font-size: 1.9rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; }
+
+/* ---------- on-device ---------- */
+.local { position: relative; overflow: hidden; background: #070C1A; isolation: isolate; }
+.local-grid { display: grid; gap: 30px; }
+.local figure { position: relative; margin-inline: calc(var(--gl) * -1) calc(var(--gr) * -1); aspect-ratio: 1 / .62; overflow: hidden; order: -1; margin-top: calc(var(--rhythm) * -1); }
+.local figure img { position: absolute; width: 100%; top: -33%; }
+.local figure::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 62%, #070C1A); }
+.facts { display: grid; gap: 22px; margin-top: 30px; }
+.facts li { padding-left: 38px; position: relative; }
+.facts svg { position: absolute; left: 0; top: 2px; width: 24px; height: 24px; }
+.facts p { color: var(--text-2); }
+
+/* ---------- perks: vanity plates ---------- */
+.perks { background: var(--bg-2); }
+.plates { display: grid; gap: 28px 24px; margin-top: 38px; }
+.plate { position: relative; display: grid; justify-items: center; padding: 11px 10px 14px; margin-bottom: 14px; border-radius: 14px; border: 4px solid #04060C; background: #EDF3FF; color: var(--ink); box-shadow: 0 0 0 2px var(--cyan); line-height: 1; }
+.plate i { font-style: normal; font-size: .75rem; font-weight: 700; color: #A3420A; margin-bottom: 8px; }
+.plate b { font-size: 2.3rem; font-weight: 800; letter-spacing: .05em; }
+.plate::before, .plate::after { content: ""; position: absolute; top: 11px; width: 10px; height: 10px; border-radius: 50%; background: #8FA0C2; border: 2px solid #04060C; }
+.plate::before { left: 14px; } .plate::after { right: 14px; }
+.plates p { color: var(--text-2); }
+.claim { margin-top: 44px; }
+
+/* ---------- faq ---------- */
+.faq { background: var(--bg-1); }
+.faq details { border-bottom: 1px solid var(--bg-3); }
+.faq summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 64px; padding: 14px 0; cursor: pointer; font-size: 1.125rem; font-weight: 600; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: ""; flex: none; width: 11px; height: 11px; margin-right: 5px; border: solid var(--cyan); border-width: 0 2px 2px 0; transform: rotate(45deg) translate(-3px, -3px); transition: transform .2s; }
+.faq details[open] summary::after { transform: rotate(225deg) translate(-3px, -3px); }
+.faq details p { color: var(--text-2); max-width: 40em; padding: 0 0 22px; }
+.faq-list { margin-top: 24px; }
+
+/* ---------- final call ---------- */
+.final { position: relative; overflow: hidden; isolation: isolate; background: #010409; padding-bottom: 62vw; }
+.final > img { position: absolute; height: auto; z-index: -1; right: 0; bottom: 0; width: 116%; max-width: none; left: -8%; }
+.final::after { content: ""; position: absolute; z-index: -1; left: 0; right: 0; bottom: 42vw; height: 24vw; background: linear-gradient(#010409, transparent); }
+.final .lede { font-size: 1.25rem; margin: 10px 0 24px; }
+
+footer { background: var(--bg-1); padding-block: 36px calc(36px + env(safe-area-inset-bottom, 0px)); color: var(--text-2); font-size: .95rem; }
+.foot { display: grid; gap: 14px; }
+.foot .brand { color: var(--text-1); }
+.foot nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.foot nav a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; }
+.foot nav a:hover { color: var(--cyan); }
+.foot nav svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.legal { font-size: .85rem; }
+
+/* ---------- reveal on scroll (only when JavaScript is running) ---------- */
+.js .rv { opacity: 0; transform: translateY(16px); }
+.js .rv.in { opacity: 1; transform: none; transition: opacity .5s, transform .5s; transition-delay: calc(var(--i, 0) * 80ms); }
+.js .bars .bar { transform-origin: 0 50%; }
+.js .bars .rv.in .bar { animation: grow .9s cubic-bezier(.2, .8, .2, 1) calc(var(--i, 0) * 80ms) backwards; }
+@keyframes grow { from { clip-path: inset(0 100% 0 0 round 12px); } to { clip-path: inset(0 0 0 0 round 12px); } }
+
+@media (max-width: 599px) {
+  .plates { grid-template-columns: 1fr 1fr; gap: 26px 14px; } .plate { padding: 9px 4px 11px; } .plate b { font-size: 1.6rem; letter-spacing: .03em; }
+  .plate::before { left: 8px; } .plate::after { right: 8px; } .plates h3 { font-size: 1.125rem; } .plates p { font-size: 1rem; line-height: 1.45; }
+  .dare { display: none; } .bars { gap: 16px; } .bars .bar { height: 68px; } .rare .fine { margin-top: 18px; }
+}
+@media (max-width: 599px) and (max-height: 640px) { .hero { min-height: 600px; } .hero .lede, .hero .hit { display: none; } }
+@media (max-width: 599px) { .view.tags { left: 0; width: 100%; aspect-ratio: auto; transform: none; } .hit { right: 16px; } }
+@media (max-width: 899px) { .hero:has(.done) .hit, .hero:has(.msg:not(:empty)) .hit, .hero:has(.done) .lede { display: none; } }
+/* ---------- very small phones ---------- */
+@media (max-width: 359px) {
+  h1 { font-size: 2.45rem; } .hit { display: none; } .nav .btn { padding: 0 14px; font-size: .875rem; } .plate b { font-size: 1.28rem; } .named b { font-size: .95rem; }
+  .waitlist .row { grid-template-columns: 1fr; border-radius: 26px; }
+  .hero { min-height: 740px; }
+}
+/* ---------- 600px and up ---------- */
+@media (min-width: 600px) {
+  .view { height: auto; width: 100%; top: 50%; transform: translate(-50%, -45%); }
+  .plates { grid-template-columns: 1fr 1fr; }
+}
+/* ---------- 900px and up ---------- */
+@media (min-width: 900px) {
+  :root { --rhythm: 128px; }
+  .nav .wrap { min-height: 80px; }
+  .hero { min-height: 660px; max-height: 900px; }
+  .view { left: auto; right: 0; width: max(54vw, 76vh); transform: translateY(-46%); -webkit-mask-image: linear-gradient(90deg, transparent, #000 34%); mask-image: linear-gradient(90deg, transparent, #000 34%); }
+  .view.tags { -webkit-mask-image: none; mask-image: none; }
+  .hero::before { background: linear-gradient(90deg, var(--bg-1) 30%, transparent 62%), linear-gradient(rgba(6,9,20,.75), transparent 18%, transparent 78%, var(--bg-0)); }
+  .hero h1 { font-size: min(6.6vw, 6rem); }
+  .hero-in { justify-content: center; gap: 26px; padding-top: 60px; padding-bottom: 20px; }
+  .hero-form { max-width: 480px; }
+  .hero .lede { font-size: 1.1875rem; line-height: 1.55; margin-bottom: 24px; }
+  .hit { right: 19%; top: 69%; padding: 11px 20px 12px 13px; gap: 0 12px; }
+  .hit b { font-size: 1.125rem; } .hit small { font-size: .85rem; } .hit svg { width: 32px; height: 32px; }
+  .waitlist .btn { padding: 0 26px; }
+  .waitlist input[type="email"] { padding-left: 22px; }
+  .lab { grid-template-columns: 1.16fr 1fr; gap: 44px; align-items: start; margin-top: 48px; }
+  .st-name strong { font-size: 4rem; }
+  .st-top, .st-name, .st-specs div, .st-note, .st-foot { padding-left: 28px; padding-right: 28px; }
+  .st-rare { margin: 22px 28px; }
+  .bars { gap: 14px; margin-top: 52px; }
+  .bars li { grid-template-columns: 220px 1fr; align-items: center; gap: 24px; }
+  .bars .who { display: block; } .bars .who b { display: block; font-size: 1.25rem; line-height: 1.3; }
+  .bars .bar { height: 118px; width: calc((100% - 84px) * var(--v) / 100); }
+  .bars .n { font-size: 3rem; }
+  .hunt-grid { grid-template-columns: 1.35fr 1fr; gap: 72px; margin-top: 88px; }
+  .dare { aspect-ratio: auto; max-width: none; align-self: stretch; }
+  .local-grid { grid-template-columns: 1fr 1.1fr; align-items: center; gap: 40px; }
+  .local figure { order: 0; margin: 0 calc((100vw - min(100vw, 1200px)) / -2 - 20px) 0 0; aspect-ratio: 1 / .72; margin-block: calc(var(--rhythm) * -.5); }
+  .local figure img { top: -24%; }
+  .local figure::after { background: linear-gradient(90deg, #070C1A, transparent 20%); }
+  .plates { grid-template-columns: repeat(4, 1fr); }
+  .plate b { font-size: clamp(1.6rem, 2.5vw, 2.1rem); }
+  .faq .wrap { display: grid; grid-template-columns: 1fr 1.7fr; gap: 56px; }
+  .faq-list { margin-top: 0; }
+  .final { padding-block: 150px 170px; }
+  .final > img { left: auto; right: -9vw; width: 70vw; bottom: 50%; transform: translateY(50%); }
+  .final::after { inset: 0 auto 0 0; width: 62vw; height: auto; background: linear-gradient(90deg, #010409 48%, transparent); }
+  .foot { grid-template-columns: auto 1fr; align-items: center; }
+  .foot nav { justify-content: flex-end; }
+  .foot .legal { grid-column: 1 / -1; }
+}
+
+/* ---------- people who turn off motion see everything, still ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .rv { opacity: 1; transform: none; } .pause { display: none; }
+  .view .beam { transform: translateY(40%); } .view .still { transform: translateY(-20%); }
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- The finished Scanca logo, traced to vector and reused below -->
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+  <symbol id="logo" viewBox="0 0 100 100"><rect width="100" height="100" rx="14" fill="#42AFFD"/><path fill="#FFF" fill-rule="evenodd" d="M20.9 89.3C16.7 88.9 13.2 85.3 12.8 81C12.6 79.7 12.7 72.3 12.8 72C13 71.7 13.1 71.6 14.3 71.6C16 71.6 15.9 71.2 15.9 76.3C15.9 80.8 15.9 81 16.3 82.2C17 83.9 18.6 85.3 20.4 85.9C21 86.1 21.1 86.1 26.1 86.1C30.3 86.2 31.2 86.2 31.3 86.3C31.9 86.8 31.8 88.9 31.2 89.3C30.9 89.4 22.2 89.4 20.9 89.3ZM68.9 89.3C68.3 89.1 68.1 87 68.6 86.4L68.8 86.2L73.9 86.1C78.5 86.1 79 86.1 79.5 85.9C81.6 85.3 83.2 83.8 83.9 81.5C84.1 81 84.1 80.9 84.1 76.6C84.2 71.1 84 71.6 85.7 71.6C87.5 71.6 87.3 71.2 87.3 76.3C87.3 81.5 87.2 82.3 86.3 84.1C85 86.7 82.8 88.5 79.8 89.2C79.2 89.4 69.2 89.5 68.9 89.3ZM59.6 68.3C57.2 68.1 56.3 67.7 55.8 66.3C55.6 65.8 55.6 65.8 55 65.8C42.9 66 34.4 65.9 30.2 65.5C29 65.3 29 65.3 28.8 65.8C28.2 67.1 27.6 67.3 25.4 67.3C20.6 67.3 19.6 66 19.6 59C19.6 56.4 19.6 56.1 20 54.5C21.2 50.2 24.1 47.1 28.3 45.8C28.9 45.7 29.4 45.5 29.4 45.5C29.4 45.5 29.4 45.3 29.3 45.1C28.4 43.2 30.6 41.6 32.9 42.5L33.4 42.7L34.5 41.6C38.4 37.7 41.9 35 43.5 34.6C45.4 34.1 65.4 33.9 67.3 34.3C70.9 35.2 74.7 38.9 76 43C76.1 43.4 76.2 43.5 76.5 43.7C79.7 46.1 80.9 51.3 79.9 58.3C79.4 62.1 78.8 62.9 76.6 63C75.1 63 74.7 62.9 74.2 62.5L73.9 62.1L72.9 62.3C72 62.6 68.1 63.6 67.5 63.7C67.2 63.8 67.2 63.8 67 64.4C66.3 67.6 64.9 68.5 61 68.3C60.8 68.3 60.2 68.3 59.6 68.3ZM64.6 65.3C66.1 64.4 66.7 58.8 65.7 55.3C65.2 53.6 64.3 52.9 63.5 53.8C61.2 56.2 62.2 66.9 64.6 65.3ZM78 60.2C78.8 58.6 78.8 52.7 77.9 51.6C77.2 50.8 76.7 52.1 76.5 54.9C76.2 58.6 77.1 61.7 78 60.2ZM40.2 56.9C43.9 56.6 45.5 56 45.1 55.1C44.9 54.6 44.8 54.6 42.8 54.7C40.4 54.8 35.3 54.8 33.3 54.7C30.6 54.5 30.3 54.6 30.4 55.3C30.6 56.4 35.6 57.2 40.2 56.9ZM53 56.5C57.3 56.2 57.9 55.8 59.2 52.8C60.1 50.9 59.5 50.6 56.2 51.3C51 52.4 46.8 54.8 47.4 56.3C47.6 56.7 49.7 56.8 53 56.5ZM27.7 56C29.1 55.3 27 53.2 23.7 51.9C22.4 51.4 21.8 51.9 21.5 53.6C21.4 54.4 21.9 55.2 22.8 55.5C24.1 56 27.1 56.3 27.7 56ZM59 44.8C60.3 44.7 60.8 44.4 61.1 43.7C61.4 42.9 62.5 38 62.5 37.4C62.5 36.5 62.4 36.5 52.1 36.6C44 36.6 43.3 36.6 42.7 36.9C40.9 37.8 35.1 43.3 35.1 44C35.1 44.8 35.1 44.8 42.9 44.9C45.3 45 58.1 44.9 59 44.8ZM64.7 44.1C66.5 41.4 71.1 41.2 71.4 43.9C71.4 44.3 71.4 44.4 71.5 44.4C71.9 44.3 73.4 44 73.6 43.9C73.9 43.8 73.9 43.7 73.3 42.5C70.9 37.5 67.4 34.9 65.8 37C65 38.1 63.8 43.7 64.2 44.5C64.3 44.7 64.3 44.7 64.7 44.1ZM13 28.3C12.7 28 12.7 28 12.7 23.3C12.7 18.6 12.7 18.6 13.2 17.3C14.1 14.3 16.6 12 19.8 11.1C20.5 10.9 20.5 10.9 25.9 10.9C32.4 10.8 31.8 10.7 31.9 12.3C31.9 14.3 32.5 14.2 26.2 14.2C20 14.2 19.6 14.3 18.1 15.6C16.1 17.3 15.9 18.1 15.9 23.6C15.8 28.2 15.8 28.2 15.5 28.4C15.1 28.6 13.2 28.5 13 28.3ZM84.5 28.4C84.1 28.2 84.1 28 84.1 23.7C84.1 20 84.1 19.6 84 19C83.5 17.1 82.2 15.5 80.4 14.7C79.4 14.2 79.4 14.2 74 14.2C67.8 14.2 68.2 14.3 68.3 12.4C68.3 10.7 67.8 10.8 73.8 10.8C78 10.8 79 10.9 79.6 11C83.6 11.7 86.8 15 87.2 19.2C87.4 20.2 87.3 27.8 87.2 28C87 28.4 86.9 28.5 85.7 28.5C85.1 28.5 84.6 28.4 84.5 28.4Z"/></symbol>
+</defs></svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#main" aria-label="Scanca, back to top"><svg aria-hidden="true"><use href="#logo"/></svg>scanca</a>
+    <a class="btn btn-sm" href="#join" data-cta="nav">Join the Waitlist</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ==================== HERO ==================== -->
+<section class="hero">
+  <div class="view">
+    <img src="img/hero.webp" width="1200" height="1600" alt="A red Porsche parked on a New York street at night, inside a cyan scan frame. As the scan line passes, the car turns into a glowing wireframe." fetchpriority="high">
+    <div class="zone" aria-hidden="true"><div class="beam"><div class="still"><img src="img/hero-x.webp" width="1200" height="1600" alt=""></div></div></div>
+    <div aria-hidden="true"><div class="frame"><i></i><i></i><i></i><i></i></div></div>
+  </div>
+  <div class="view tags">
+    <div class="hit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#00E5FF"/><path d="M6.6 12.5L10.3 16L17.4 8.4" fill="none" stroke="#0A0F1E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Porsche 718 Spyder</b><small>2020–2023 · Example result</small></div>
+  </div>
+  <button class="pause" id="pause" type="button" aria-label="Pause animation"></button>
+  <div class="wrap hero-in">
+    <h1>Point. Scan. <span>Know any car.</span></h1>
+    <div class="hero-form">
+      <!-- Shows only when WAITLIST_COUNT (in the script below) is a real number -->
+      <p class="pill-count" id="waitlist-count" hidden></p>
+      <p class="lede">Make, model and year in seconds, even with no signal. Join Scandrop for early access.</p>
+      <div class="signup" id="join">
+        <!-- OPTION B: Beehiiv's ready-made form. Leave empty to use the custom form.
+             If you paste a code on the next line, the custom forms hide themselves. -->
+        <div id="beehiiv-embed-slot"><!-- PASTE BEEHIIV EMBED CODE HERE --></div>
+        <form class="waitlist" data-place="hero" method="post" novalidate>
+          <label class="sr" for="email-hero">Email address</label>
+          <div class="row"><input id="email-hero" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Enter your email" required aria-describedby="msg-hero"><button class="btn" type="submit">Join the Waitlist</button></div>
+          <div class="trap" aria-hidden="true"><label>Leave this empty <input name="confirm_site" type="text" tabindex="-1" autocomplete="off"></label></div>
+          <p class="msg" id="msg-hero" role="alert"></p>
+        </form>
+        <p class="micro">Free. No spam. Be first when we launch on iOS.</p>
+        <p class="consent">By joining you agree to receive launch emails from Scanca. Unsubscribe anytime. <a href="privacy.html">Privacy</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TRY A SCAN ==================== -->
+<section class="section try" id="try">
+  <div class="wrap">
+    <h2>You've seen the car. Now find out what it is.</h2>
+    <p class="lede">Pick a car and scan it. You get a window sticker, not a wall of search results.</p>
+    <div class="lab">
+      <div class="scanner">
+        <div class="finder" id="finder">
+          <img id="finder-photo" src="img/lambo.webp" width="900" height="900" alt="Black Lamborghini with a rear wing, parked on a street" loading="lazy">
+          <div class="zone" aria-hidden="true"><div class="beam"><div class="still"><img id="finder-xray" src="img/lambo-x.webp" width="900" height="900" alt="" loading="lazy"></div></div></div>
+          <div aria-hidden="true"><div class="frame"><i></i><i></i><i></i><i></i></div></div>
+          <p class="named" id="named" aria-hidden="true"><b>Lamborghini Huracán</b><span>2015–2024</span></p>
+          <button class="shutter" id="shutter" type="button">Scan this car</button>
+        </div>
+        <div class="picks" id="picks" role="group" aria-label="Choose a car to scan">
+          <button type="button" data-car="lambo" aria-pressed="true" aria-label="Black Lamborghini with a rear wing, parked on a street"><img src="img/lambo.webp" width="900" height="900" alt="" loading="lazy"></button>
+          <button type="button" data-car="spyder" aria-pressed="false" aria-label="Red Porsche with a black soft top, parked at night"><img src="img/spyder.webp" width="900" height="900" alt="" loading="lazy"></button>
+          <button type="button" data-car="m8" aria-pressed="false" aria-label="Blue BMW convertible with black wheels"><img src="img/m8.webp" width="900" height="900" alt="" loading="lazy"></button>
+          <button type="button" data-car="grey" aria-pressed="false" aria-label="Light grey BMW sedan with a black roof"><img src="img/grey.webp" width="900" height="900" alt="" loading="lazy"></button>
+          <button type="button" data-car="f30" aria-pressed="false" aria-label="Black BMW sedan with gold wheels and yellow headlights"><img src="img/f30.webp" width="900" height="900" alt="" loading="lazy"></button>
+        </div>
+        <p class="fine" style="margin-top:12px">Real photos we took in New York. Results are examples while we finish the beta.</p>
+      </div>
+      <div class="printer">
+        <!-- WINDOW STICKER. The text for every car is in the CARS list in the script. -->
+        <article class="sticker" id="sticker" aria-live="polite">
+          <div class="st-top"><b>scanca</b><span>Example result</span></div>
+          <div class="st-name"><span data-f="make">Lamborghini</span><strong data-f="model">Huracán</strong><span data-f="years">2015–2024</span></div>
+          <dl class="st-specs">
+            <div><dt>Body</dt><dd data-f="body">Supercar</dd></div><div><dt>Engine</dt><dd data-f="engine">5.2L V10</dd></div>
+            <div><dt>Layout</dt><dd data-f="layout">Mid-engine</dd></div><div><dt>Comes from</dt><dd data-f="from">Italy</dd></div>
+          </dl>
+          <div class="st-rare"><b data-f="score">97</b><div><p><small>Rarity score, coming soon</small><span data-f="tier">Super Rare</span></p><div class="meter" style="--v:97"><i></i></div></div></div>
+          <p class="st-note"><b>Spotter's note</b><span data-f="note">The V10 sits right behind the seats. The big wing and front lip on this one look aftermarket.</span></p>
+          <div class="st-foot"><span>Spotted in<br>New York</span><i aria-hidden="true"></i></div>
+        </article>
+        <div class="signup after"><h3>Want this on your phone?</h3>
+        <form class="waitlist" data-place="demo" method="post" novalidate>
+          <label class="sr" for="email-demo">Email address</label>
+          <div class="row"><input id="email-demo" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Enter your email" required aria-describedby="msg-demo"><button class="btn" type="submit">Get a beta invite</button></div>
+          <div class="trap" aria-hidden="true"><label>Leave this empty <input name="confirm_site" type="text" tabindex="-1" autocomplete="off"></label></div>
+          <p class="msg" id="msg-demo" role="alert"></p>
+        </form>
+        <p class="consent">By joining you agree to receive launch emails from Scanca. Unsubscribe anytime. <a href="privacy.html">Privacy</a></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ON YOUR PHONE ==================== -->
+<section class="section local">
+  <div class="wrap local-grid">
+    <div>
+      <h2>No signal.<br>No upload.<br>No guessing.</h2>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#00E5FF"/><path d="M6.6 12.5L10.3 16L17.4 8.4" fill="none" stroke="#0A0F1E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>It works in a parking garage</h3><p>Scanca reads the car right on your iPhone, so you still get the make, model and year with zero bars.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#00E5FF"/><path d="M6.6 12.5L10.3 16L17.4 8.4" fill="none" stroke="#0A0F1E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Your photos stay yours</h3><p>We never upload the picture to identify the car.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#00E5FF"/><path d="M6.6 12.5L10.3 16L17.4 8.4" fill="none" stroke="#0A0F1E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>It says when it isn't sure</h3><p>You get "not sure" before you get a wrong answer.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#00E5FF"/><path d="M6.6 12.5L10.3 16L17.4 8.4" fill="none" stroke="#0A0F1E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>It starts with U.S. cars</h3><p>We're starting with cars sold here, with more to come. No ads, no clutter.</p></li>
+      </ul>
+    </div>
+    <figure><img src="img/grey-x.webp" width="900" height="900" alt="Glowing cyan wireframe of a sedan" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- ==================== THE HUNT ==================== -->
+<section class="section rare">
+  <div class="wrap">
+    <h2>Then go hunting.</h2>
+    <p class="lede">Every car gets a rarity score out of 100. The rarer the find, the more points it's worth. <span class="tag">Coming soon</span></p>
+    <ol class="bars">
+      <li class="rv" style="--v:97;--c:var(--t-super);--y:42%"><div class="who"><b>Lamborghini Huracán</b><span>Super Rare<em> · 15 points</em></span></div><div class="lane"><div class="bar"><img src="img/lambo.webp" width="900" height="900" alt="" loading="lazy"></div><span class="n">97</span></div></li>
+      <li class="rv" style="--v:84;--c:var(--t-rare);--y:50%"><div class="who"><b>Porsche 718 Spyder</b><span>Rare<em> · 7 points</em></span></div><div class="lane"><div class="bar"><img src="img/spyder.webp" width="900" height="900" alt="" loading="lazy"></div><span class="n">84</span></div></li>
+      <li class="rv" style="--v:80;--c:var(--t-rare);--y:47%"><div class="who"><b>BMW M8 Convertible</b><span>Rare<em> · 7 points</em></span></div><div class="lane"><div class="bar"><img src="img/m8.webp" width="900" height="900" alt="" loading="lazy"></div><span class="n">80</span></div></li>
+      <li class="rv" style="--v:55;--c:var(--t-uncommon);--y:48%"><div class="who"><b>BMW 550e</b><span>Uncommon<em> · 3 points</em></span></div><div class="lane"><div class="bar"><img src="img/grey.webp" width="900" height="900" alt="" loading="lazy"></div><span class="n">55</span></div></li>
+      <li class="rv" style="--v:24;--c:var(--t-common);--y:52%"><div class="who"><b>BMW 3 Series</b><span>Common<em> · 1 point</em></span></div><div class="lane"><div class="bar"><img src="img/f30.webp" width="900" height="900" alt="" loading="lazy"></div><span class="n">24</span></div></li>
+    </ol>
+    <div class="hunt-grid">
+      <div><h3 class="sub">Most wanted near you</h3>
+      <ol class="wanted">
+        <li class="rv"><b>Ferrari 488 / F8</b><i><span class="sr">Rarity score </span>98</i><span>Check luxury valets downtown</span></li>
+        <li class="rv"><b>McLaren 720S</b><i><span class="sr">Rarity score </span>98</i><span>Weekend car meets</span></li>
+        <li class="rv"><b>Rolls-Royce Cullinan</b><i><span class="sr">Rarity score </span>96</i><span>Hotel entrances, shopping districts</span></li>
+        <li class="rv"><b>Porsche 911 GT3</b><i class="r"><span class="sr">Rarity score </span>88</i><span>Cars &amp; Coffee Sundays</span></li>
+        <li class="rv"><b>Nissan GT-R</b><i class="r"><span class="sr">Rarity score </span>84</i><span>Night meets</span></li>
+      </ol></div>
+      <div class="dare rv"><img src="img/m8.webp" width="900" height="900" alt="Blue BMW convertible parked on a street" loading="lazy">
+        <div><span class="fine">Today's challenge</span><strong>Scan a convertible.</strong></div></div>
+    </div>
+    <p class="fine" style="margin-top:26px">Example scores and list.</p>
+  </div>
+</section>
+
+<!-- ==================== SCANDROP PERKS ==================== -->
+<section class="section perks">
+  <div class="wrap">
+    <h2>Join early. Get more.</h2>
+    <ul class="plates">
+      <li class="rv"><div class="plate" aria-hidden="true"><i>Scandrop</i><b>1STINLN</b></div><h3>Priority access</h3><p>Get in ahead of the public launch.</p></li>
+      <li class="rv"><div class="plate" aria-hidden="true"><i>Scandrop</i><b>BRNGM8S</b></div><h3>Referral rewards</h3><p>Invite friends, unlock launch perks. <span class="tag">Coming soon</span></p></li>
+      <li class="rv"><div class="plate" aria-hidden="true"><i>Scandrop</i><b>BETACAR</b></div><h3>Beta invites</h3><p>Waitlist members are first to be invited to test.</p></li>
+      <li class="rv"><div class="plate" aria-hidden="true"><i>Scandrop</i><b>SNKPEEK</b></div><h3>First look</h3><p>See new features before the public does.</p></li>
+    </ul>
+    <div class="signup claim">
+      <form class="waitlist" data-place="perks" method="post" novalidate>
+          <label class="sr" for="email-perks">Email address</label>
+          <div class="row"><input id="email-perks" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Enter your email" required aria-describedby="msg-perks"><button class="btn" type="submit">Claim My Spot</button></div>
+          <div class="trap" aria-hidden="true"><label>Leave this empty <input name="confirm_site" type="text" tabindex="-1" autocomplete="off"></label></div>
+          <p class="msg" id="msg-perks" role="alert"></p>
+        </form>
+      <p class="consent">By joining you agree to receive launch emails from Scanca. Unsubscribe anytime. <a href="privacy.html">Privacy</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FAQ ==================== -->
+<section class="section faq" id="faq">
+  <div class="wrap">
+    <div><h2>Questions</h2><p class="lede">Got another one? <a href="mailto:hello@scanca.io">hello@scanca.io</a></p></div>
+    <div class="faq-list">
+      <details><summary>When does Scanca launch?</summary><p>We're starting a closed beta soon, followed by a public App Store launch. Waitlist members get updates first.</p></details>
+      <details><summary>Is it free?</summary><p>Joining the waitlist is free. Scanca will have a free tier with premium options for unlimited scans and advanced data.</p></details>
+      <details><summary>Is it on Android?</summary><p>Not at launch. Scanca is iOS-only so we can make it fast and polished.</p></details>
+      <details><summary>How accurate is it?</summary><p>Accuracy is our top priority. We focus on U.S. models and test before every release. Early versions will start with a focused set of cars and expand over time.</p></details>
+      <details><summary>What cars does it recognize?</summary><p>We're starting with a focused set of U.S. models and expanding from there, with new brands added through regular model updates.</p></details>
+      <details><summary>What do you do with my email?</summary><p>We use it to send launch updates and your beta invite. No selling, no spam. Unsubscribe anytime.</p></details>
+      <details><summary>Can dealerships or insurers use it?</summary><p>We're exploring API access for businesses. Email <a href="mailto:hello@scanca.io">hello@scanca.io</a> to be notified.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FINAL CALL ==================== -->
+<section class="section final">
+  <img src="img/final.webp" width="1024" height="560" alt="" loading="lazy">
+  <div class="wrap">
+    <h2>Get on the list<br>before launch.</h2>
+    <p class="lede">Be first to scan. Be first to know.</p>
+    <div class="signup">
+      <form class="waitlist" data-place="final" method="post" novalidate>
+          <label class="sr" for="email-final">Email address</label>
+          <div class="row"><input id="email-final" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Enter your email" required aria-describedby="msg-final"><button class="btn" type="submit">Join the Waitlist</button></div>
+          <div class="trap" aria-hidden="true"><label>Leave this empty <input name="confirm_site" type="text" tabindex="-1" autocomplete="off"></label></div>
+          <p class="msg" id="msg-final" role="alert"></p>
+        </form>
+      <p class="micro">Free. No spam. Be first when we launch on iOS.</p>
+      <p class="consent">By joining you agree to receive launch emails from Scanca. Unsubscribe anytime. <a href="privacy.html">Privacy</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="wrap foot">
+    <span class="brand"><svg aria-hidden="true"><use href="#logo"/></svg>scanca</span>
+    <nav aria-label="Footer">
+      <a href="https://www.instagram.com/scanca.io/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg>Instagram</a>
+      <!-- TIKTOK: hidden until the real link replaces #TIKTOK_URL. Then delete this line and the closing arrow.
+      <a href="#TIKTOK_URL"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 3V15.5A4 4 0 1 1 9.5 11.5M13.5 3C13.5 6 16 8.5 19 8.5"/></svg>TikTok</a>
+      -->
+      <a href="privacy.html">Privacy Policy</a>
+      <!-- CONTACT EMAIL: make sure this inbox exists -->
+      <a href="mailto:hello@scanca.io">Contact</a>
+    </nav>
+    <p class="legal">© 2026 Scanca LLC. New York.<br>Dealership or insurer? <a href="mailto:hello@scanca.io">Ask about future API access.</a><br>Scanca is not affiliated with any car manufacturer. All trademarks belong to their owners.</p>
+  </div>
+</footer>
+
+<!-- Success message, copied into the page after a signup goes through -->
+<template id="done-template">
+  <div class="done" tabindex="-1">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#3DFFA2"/><path d="M14 25L21 32L34 17" fill="none" stroke="#060914" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <strong>You're on the list.</strong>
+    <span>Check your inbox for a welcome email from Scandrop.</span>
+    <button class="btn btn-sm btn-line" type="button" data-share>Share Scanca</button>
+  </div>
+</template>
+<div class="sr" id="live" aria-live="polite"></div>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://scanca.io/#org","name":"Scanca LLC","url":"https://scanca.io/","image":"https://scanca.io/og-image.jpg","address":{"@type":"PostalAddress","addressRegion":"NY","addressCountry":"US"}},{"@type":"WebSite","name":"Scanca","url":"https://scanca.io/","publisher":{"@id":"https://scanca.io/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When does Scanca launch?","acceptedAnswer":{"@type":"Answer","text":"We're starting a closed beta soon, followed by a public App Store launch. Waitlist members get updates first."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Joining the waitlist is free. Scanca will have a free tier with premium options for unlimited scans and advanced data."}},{"@type":"Question","name":"Is it on Android?","acceptedAnswer":{"@type":"Answer","text":"Not at launch. Scanca is iOS-only so we can make it fast and polished."}},{"@type":"Question","name":"How accurate is it?","acceptedAnswer":{"@type":"Answer","text":"Accuracy is our top priority. We focus on U.S. models and test before every release. Early versions will start with a focused set of cars and expand over time."}},{"@type":"Question","name":"What cars does it recognize?","acceptedAnswer":{"@type":"Answer","text":"We're starting with a focused set of U.S. models and expanding from there, with new brands added through regular model updates."}},{"@type":"Question","name":"What do you do with my email?","acceptedAnswer":{"@type":"Answer","text":"We use it to send launch updates and your beta invite. No selling, no spam. Unsubscribe anytime."}},{"@type":"Question","name":"Can dealerships or insurers use it?","acceptedAnswer":{"@type":"Answer","text":"We're exploring API access for businesses. Email hello@scanca.io to be notified."}}]}]}</script>
+
+<script>
+/* =====================================================================
+   SETTINGS. These are the only lines you should need to touch.
+
+   HOW SIGNUPS REACH BEEHIIV
+   Beehiiv no longer documents a public "form action URL". The supported way
+   is its API, which needs a secret key. A secret key can never sit in a web
+   page, so the form posts to a small file on your own site instead:
+   functions/api/subscribe.js. Cloudflare runs it and holds the key.
+
+   In Beehiiv:    Settings > API. Create a key and copy your Publication ID.
+   In Cloudflare: your Pages project > Settings > Variables and Secrets.
+                  Add BEEHIIV_API_KEY and BEEHIIV_PUBLICATION_ID. Redeploy.
+
+   Hosting somewhere other than Cloudflare? Use Option B instead:
+   Beehiiv > Subscribers > Subscribe forms > Create new form >
+   Save & get embed code. Paste it into #beehiiv-embed-slot in the hero.
+   ===================================================================== */
+const BEEHIIV_FORM_ACTION = "/api/subscribe";
+const WAITLIST_COUNT = null;                 // REAL NUMBER ONLY, e.g. 250. null hides the pill.
+const SHARE_URL = "https://scanca.io/?utm_source=share&utm_medium=referral&utm_campaign=waitlist";
+
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+
+/* ---------- analytics: does nothing until you turn on a tool in <head> ---------- */
+function track(name, props = {}) {
+  if (typeof window.plausible === "function") window.plausible(name, { props });
+  else if (typeof window.gtag === "function") window.gtag("event", name, props);
+}
+
+/* ---------- where the visitor came from: ?utm_source=tiktok&ref=abc ---------- */
+const params = new URLSearchParams(location.search);
+const source = {};
+["utm_source", "utm_medium", "utm_campaign", "ref"].forEach((k) => { if (params.get(k)) source[k] = params.get(k); });
+
+/* ---------- waitlist count ---------- */
+if (Number.isInteger(WAITLIST_COUNT) && WAITLIST_COUNT > 0) {
+  $("#waitlist-count").textContent = WAITLIST_COUNT.toLocaleString("en-US") + " car people already on the list";
+  $("#waitlist-count").hidden = false;
+}
+
+/* ---------- signup forms ---------- */
+const forms = $$(".waitlist");
+
+if ($("#beehiiv-embed-slot").children.length) {
+  // Option B is in use: hide the custom hero form, turn the others into links up to it.
+  forms.forEach((form) => {
+    if (form.dataset.place !== "hero") {
+      const link = document.createElement("a");
+      link.className = "btn"; link.href = "#join"; link.textContent = $("button", form).textContent;
+      form.before(link);
+    }
+    form.remove();
+  });
+} else {
+  forms.forEach((form) => {
+    const input = $("input[type=email]", form), button = $("button", form), msg = $(".msg", form), label = button.textContent;
+    let busy = false;
+    const fail = (text) => { msg.textContent = text; };
+
+    input.addEventListener("input", () => { msg.textContent = ""; input.removeAttribute("aria-invalid"); $(".row", form).classList.remove("bad"); });
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (busy) return;                                   // no double submits
+      msg.textContent = "";
+      const email = input.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+        input.setAttribute("aria-invalid", "true"); $(".row", form).classList.add("bad");
+        fail(email ? "That email looks incomplete. Try something like you@email.com." : "Enter your email to join.");
+        input.focus();
+        return;
+      }
+      busy = true; button.disabled = true; button.textContent = "Joining...";
+      try {
+        const res = await fetch(BEEHIIV_FORM_ACTION, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email, confirm_site: form.elements.confirm_site.value, ...source }),
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error("Signup failed: " + res.status);
+        track("waitlist_submit_success", { location: form.dataset.place });
+        showDone(form);
+      } catch (err) {
+        console.error(err);
+        track("waitlist_submit_error", { location: form.dataset.place });
+        busy = false; button.disabled = false; button.textContent = label;
+        fail("Something went wrong. Please try again.");   // the typed email stays put
+      }
+    });
+  });
+}
+
+function showDone(submitted) {
+  $$("[data-cta]").forEach((a) => { a.hidden = true; });
+  forms.forEach((form) => {
+    const box = form.closest(".signup");
+    const done = $("#done-template").content.cloneNode(true).firstElementChild;
+    $("[data-share]", done).addEventListener("click", share);
+    $$(".micro, .consent, h3", box).forEach((el) => el.remove());
+    form.replaceWith(done);
+    if (form === submitted) done.focus({ preventScroll: true });
+  });
+  $("#live").textContent = "You're on the list. Check your inbox for a welcome email from Scandrop.";
+}
+
+async function share(event) {
+  const button = event.currentTarget;
+  track("share_click");
+  if (navigator.share) {
+    try { await navigator.share({ title: "Scanca", text: "An app that tells you what any car is. Get on the list:", url: SHARE_URL }); } catch (e) { /* closed the share sheet */ }
+    return;
+  }
+  try { await navigator.clipboard.writeText(SHARE_URL); button.textContent = "Link copied"; }
+  catch (e) { button.textContent = "scanca.io"; }
+}
+
+/* ---------- small interactions ---------- */
+$("#pause").addEventListener("click", (e) => { e.currentTarget.setAttribute("aria-label", $(".hero").classList.toggle("paused") ? "Play animation" : "Pause animation"); });
+$$("[data-cta]").forEach((a) => a.addEventListener("click", (e) => {
+  track("cta_click", { location: a.dataset.cta });
+  const field = $("#email-hero"); if (!field) return;
+  e.preventDefault(); field.focus({ preventScroll: true });          // opens the keyboard on iPhone
+  scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+}));
+$$(".faq details").forEach((d) => d.addEventListener("toggle", () => { if (d.open) track("faq_open", { question: $("summary", d).textContent }); }));
+
+const nav = $("#nav");
+const stick = () => nav.classList.toggle("stuck", scrollY > 24);
+addEventListener("scroll", stick, { passive: true }); stick();
+
+/* ---------- try a scan ---------- */
+const CARS = [
+ {
+  "id": "lambo",
+  "alt": "Black Lamborghini with a rear wing, parked on a street",
+  "make": "Lamborghini",
+  "model": "Huracán",
+  "years": "2015–2024",
+  "body": "Supercar",
+  "engine": "5.2L V10",
+  "layout": "Mid-engine",
+  "from": "Italy",
+  "score": 97,
+  "tier": "Super Rare",
+  "note": "The V10 sits right behind the seats. The big wing and front lip on this one look aftermarket."
+ },
+ {
+  "id": "spyder",
+  "alt": "Red Porsche with a black soft top, parked at night",
+  "make": "Porsche",
+  "model": "718 Spyder",
+  "years": "2020–2023",
+  "body": "Roadster",
+  "engine": "4.0L flat-six",
+  "layout": "Mid-engine",
+  "from": "Germany",
+  "score": 84,
+  "tier": "Rare",
+  "note": "See the slot just ahead of the hood? A regular Boxster doesn't have one."
+ },
+ {
+  "id": "m8",
+  "alt": "Blue BMW convertible with black wheels",
+  "make": "BMW",
+  "model": "M8 Convertible",
+  "years": "2020–2025",
+  "body": "Grand tourer",
+  "engine": "4.4L twin-turbo V8",
+  "layout": "Front-engine",
+  "from": "Germany",
+  "score": 80,
+  "tier": "Rare",
+  "note": "The M8 badge in the grille gives it away. BMW skipped the 2021 model year in the U.S."
+ },
+ {
+  "id": "grey",
+  "alt": "Light grey BMW sedan with a black roof",
+  "make": "BMW",
+  "model": "550e",
+  "years": "2025 and up",
+  "body": "Sedan",
+  "engine": "Turbo six + electric",
+  "layout": "Front-engine",
+  "from": "Germany",
+  "score": 55,
+  "tier": "Uncommon",
+  "note": "See the little door on the front fender? That is the charging port, so this one is a plug-in hybrid."
+ },
+ {
+  "id": "f30",
+  "alt": "Black BMW sedan with gold wheels and yellow headlights",
+  "make": "BMW",
+  "model": "3 Series",
+  "years": "2012–2018",
+  "body": "Sedan",
+  "engine": "Not sure",
+  "layout": "Front-engine",
+  "from": "Germany",
+  "score": 24,
+  "tier": "Common",
+  "note": "The engine badge isn't in the photo, so we won't guess. Gold wheels and yellow headlights aren't factory."
+ }
+];
+const finder = $("#finder"), photo = $("#finder-photo"), xray = $("#finder-xray"), sticker = $("#sticker"), shutter = $("#shutter"), named = $("#named");
+let current = CARS[0], timer;
+function fill(car) {
+  ["make", "model", "years", "body", "engine", "layout", "from", "score", "tier", "note"].forEach((f) => { $('[data-f="' + f + '"]', sticker).textContent = car[f]; });
+  $(".meter", sticker).style.setProperty("--v", car.score);
+  $("b", named).textContent = car.make + " " + car.model; $("span", named).textContent = car.years;
+}
+function scan() {
+  clearTimeout(timer);
+  finder.classList.remove("scanning"); sticker.classList.remove("print"); named.classList.remove("pop");
+  void finder.offsetWidth;                       // restarts the animation
+  finder.classList.add("scanning"); shutter.textContent = "Scanning...";
+  const wait = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 1300;
+  timer = setTimeout(() => {
+    fill(current); sticker.classList.add("print"); named.classList.add("pop"); shutter.textContent = "Scan again";
+    track("demo_scan", { car: current.id });
+    timer = setTimeout(() => finder.classList.remove("scanning"), 400);
+  }, wait);
+}
+shutter.addEventListener("click", scan);
+if ("IntersectionObserver" in window) {        // runs one scan by itself the first time the demo is on screen
+  const first = new IntersectionObserver((e) => { if (e[0].isIntersecting) { first.disconnect(); if (!timer) scan(); } }, { threshold: .7 });
+  first.observe(finder);
+}
+$$("#picks button").forEach((b) => b.addEventListener("click", async () => {
+  current = CARS.find((c) => c.id === b.dataset.car);
+  $$("#picks button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+  photo.src = "img/" + current.id + ".webp"; photo.alt = current.alt; xray.src = "img/" + current.id + "-x.webp";
+  try { await Promise.all([photo.decode(), xray.decode()]); } catch (e) { /* show it anyway */ }
+  if (b.getAttribute("aria-pressed") === "true") scan();
+}));
+
+/* reveal on scroll */
+const items = $$(".rv");
+items.forEach((el) => el.style.setProperty("--i", [...el.parentElement.children].filter((c) => c.classList.contains("rv")).indexOf(el)));
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -6% 0px" });
+  items.forEach((el) => io.observe(el));
+} else items.forEach((el) => el.classList.add("in"));
+</script>
+</body>
+</html>
